@@ -3,7 +3,7 @@ A Minecraft Fabric mod featuring dynamic weather and destructive natural disaste
 
 Dynamic weather and destructive natural disasters for **Minecraft Java Edition 26.3**, built with Fabric.
 
-**Version 0.5.1 · Experimental release · MIT license**
+**Version 0.7.1 · Experimental release · MIT license**
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
