@@ -1,0 +1,37 @@
+# Atmospheric Disasters 0.7.0 
+
+For Minecraft Java 26.3, Fabric Loader 0.20.1, Fabric API 0.169.4+26.3,
+and Java 25.
+
+## Changes
+
+- Track nearby events with bearing, closest approach and estimated arrival.
+- Get local evacuation terrain suggestions for floods, tsunamis, landslides and wildfires.
+- Craft and place Radar Stations and Warning Sirens to interact with monitoring tools.
+- Snow accumulates more readily behind obstacles. Wet slides can deposit extra soil.
+- Nonfuel gaps interrupt modeled wildfire spread. Native fire can still spread.
+- Choose Coastal Evacuation, Winter Storms or Wildfire Season in World Settings.
+- Ignore client weather snapshots from a different dimension.
+
+Use F10 for controls. Summoning disasters and applying presets requires game-master
+permission. In singleplayer, enable Allow Commands. Tracking and evacuation
+suggestions are available to players.
+
+## Installation
+
+Install the mod JAR and Fabric API on the client and server. Remove the previous
+version of Atmospheric Disasters before installing. Back up worlds first.
+
+The source ZIP contains the project and build instructions. It is for developers.
+
+## Validation and limits
+
+The build and 24 unit tests passed. The new blocks and gameplay effects still
+need in-game visual and multiplayer testing. Evacuation suggestions sample
+loaded terrain and do not verify walking routes. Stations require interaction
+to read warnings. Fire and water can continue spreading after events stop.
+
+Code and original procedural assets are MIT licensed. See the source package
+for third-party notices.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
