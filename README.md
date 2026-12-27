@@ -33,7 +33,8 @@ These are game-oriented simulations. They are not validated scientific models or
 | Java | 25 |
 | Fabric Loader | 0.20.1 or newer; developed against 0.20.1 |
 | Fabric API | 0.169.4+26.3 |
-| Atmospheric Disasters | 0.5.1 |
+| Atmospheric Disasters | 0.7.1 |
+(Fabric Loader or Fabric API are not needed if you are using NeoForge)
 
 Install the mod and Fabric API on **both the client and server**. Other Minecraft versions are unsupported. No external shader pack is required. Optional-mod compatibility has not been fully validated; see [compatibility notes](docs/COMPATIBILITY.md).
 
